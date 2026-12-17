@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RohanTech Solutions — Doorstep IT Support, Laptop Repair & AMC Plans in Hyderabad</title>
+  <meta name="description" content="RohanTech Solutions provides doorstep IT support across Hyderabad (20–25 km radius) with 6 years of experience since 2021. AMC plans, laptop screen/battery/keyboard replacement, Mac support, printer & Wi-Fi setup, SSD/RAM upgrades, and data recovery. Call +91 7396345795." />
+  <meta property="og:title" content="RohanTech Solutions — IT Support & Computer Services in Hyderabad" />
+  <meta property="og:description" content="Doorstep IT support across Hyderabad (20–25 km radius). AMC plans, laptop parts replacement, Mac support, printer & Wi-Fi setup. Open daily 9:30 AM – 9:00 PM." />
+  <meta property="og:type" content="website" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    body {
+      font-family: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .service-card {
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px -8px rgba(15, 23, 42, 0.12);
+    }
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.28s ease;
+    }
+    .faq-item[data-open="true"] .faq-content {
+      max-height: 260px;
+    }
+    .faq-item[data-open="true"] .faq-chevron {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+      <a href="#top" class="flex items-center gap-2.5 text-slate-900">
+        <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-slate-900 text-white">
+          <i data-lucide="cpu" class="h-5 w-5"></i>
+        </span>
+        <span class="text-base font-semibold tracking-tight sm:text-lg">RohanTech <span class="text-blue-700">Solutions</span></span>
+      </a>
+
+      <nav class="hidden items-center gap-5 text-sm font-medium text-slate-600 md:flex">
+        <a href="#services" class="transition hover:text-slate-900">Services</a>
+        <a href="#why-us" class="transition hover:text-slate-900">Why Us</a>
+        <a href="#how-it-works" class="transition hover:text-slate-900">How It Works</a>
+        <a href="#faq" class="transition hover:text-slate-900">FAQ</a>
+        <a href="tel:+917396345795" class="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 px-3 py-2 text-slate-800 transition hover:bg-slate-100">
+          <i data-lucide="phone" class="h-4 w-4 text-blue-700"></i>
+          +91 7396345795
+        </a>
+        <a href="#book" class="rounded-lg bg-blue-700 px-4 py-2 text-white transition hover:bg-blue-800">Book Now</a>
+      </nav>
+
+      <button id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu" class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-100 md:hidden">
+        <i data-lucide="menu" class="h-5 w-5"></i>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden border-t border-slate-200 bg-white px-4 py-3 md:hidden">
+      <div class="flex flex-col gap-2 text-sm font-medium text-slate-700">
+        <a href="#services" class="rounded-lg px-3 py-2 hover:bg-slate-100 mobile-link">Services</a>
+        <a href="#why-us" class="rounded-lg px-3 py-2 hover:bg-slate-100 mobile-link">Why Us</a>
+        <a href="#how-it-works" class="rounded-lg px-3 py-2 hover:bg-slate-100 mobile-link">How It Works</a>
+        <a href="#faq" class="rounded-lg px-3 py-2 hover:bg-slate-100 mobile-link">FAQ</a>
+        <div class="mt-2 grid grid-cols-2 gap-2">
+          <a href="tel:+917396345795" class="inline-flex items-center justify-center gap-1.5 rounded-lg border border-slate-300 px-3 py-2.5 text-center font-semibold text-slate-800 hover:bg-slate-100">
+            <i data-lucide="phone" class="h-4 w-4 text-blue-700"></i>
+            Call Now
+          </a>
+          <a href="https://wa.me/917396345795?text=Hi%20RohanTech%20Solutions%2C%20I%20need%20IT%20support." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded-lg bg-green-600 px-3 py-2.5 text-center font-semibold text-white hover:bg-green-700">
+            <i data-lucide="message-circle" class="h-4 w-4"></i>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="border-b border-slate-200 bg-gradient-to-b from-white to-slate-50">
+      <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 py-12 sm:px-6 md:grid-cols-2 md:py-16 lg:py-20">
+        <div>
+          <div class="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-3.5 py-1 text-xs font-semibold text-blue-800">
+            <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+            Open Daily · 9:30 AM – 9:00 PM · Hyderabad (20–25 km)
+          </div>
+          <h1 class="mt-5 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
+            Doorstep IT Support, Laptop Repair &amp; AMC Plans in Hyderabad
+          </h1>
+          <p class="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
+            With <strong class="font-semibold text-slate-900">6 years of hands-on experience (since 2021)</strong>, RohanTech Solutions handles AMC plans, laptop screen/battery/keyboard replacements, Mac support, printer &amp; Wi-Fi setup, and everyday troubleshooting across a <strong class="font-semibold text-slate-900">20–25 km radius</strong>.
+          </p>
+
+          <div class="mt-7 flex flex-wrap gap-3">
+            <a href="https://wa.me/917396345795?text=Hi%20RohanTech%20Solutions%2C%20I%20would%20like%20to%20book%20a%20service." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl bg-green-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-green-700">
+              <i data-lucide="message-circle" class="h-4 w-4"></i>
+              WhatsApp Us
+            </a>
+            <a href="tel:+917396345795" class="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800">
+              <i data-lucide="phone" class="h-4 w-4"></i>
+              Call +91 7396345795
+            </a>
+            <a href="#book" class="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 transition hover:bg-slate-100">
+              <i data-lucide="calendar-check" class="h-4 w-4"></i>
+              Book Slot
+            </a>
+          </div>
+
+          <div class="mt-8 grid grid-cols-3 gap-4 border-t border-slate-200 pt-6">
+            <div>
+              <p class="text-xl font-bold text-slate-900 sm:text-2xl">6+</p>
+              <p class="text-xs text-slate-600 sm:text-sm">Years (Since 2021)</p>
+            </div>
+            <div>
+              <p class="text-xl font-bold text-slate-900 sm:text-2xl">20–25 km</p>
+              <p class="text-xs text-slate-600 sm:text-sm">Hyderabad Coverage</p>
+            </div>
+            <div>
+              <p class="text-xl font-bold text-slate-900 sm:text-2xl">7 Days</p>
+              <p class="text-xs text-slate-600 sm:text-sm">9:30 AM – 9 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900 p-6 text-white shadow-xl sm:p-7">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+              <div class="flex items-center gap-2.5">
+                <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-600 text-white">
+                  <i data-lucide="laptop" class="h-5 w-5"></i>
+                </span>
+                <div>
+                  <p class="text-sm font-semibold text-white">RohanTech Dispatch</p>
+                  <p class="text-xs text-slate-400">Hyderabad · 20–25 km radius</p>
+                </div>
+              </div>
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/15 px-2.5 py-1 text-xs font-medium text-emerald-300">
+                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                Open Today
+              </span>
+            </div>
+
+            <div class="mt-5 space-y-3">
+              <div class="flex items-center justify-between rounded-xl border border-slate-800 bg-slate-800/60 px-4 py-3">
+                <span class="inline-flex items-center gap-2.5 text-sm font-medium text-slate-100">
+                  <i data-lucide="shield-check" class="h-4 w-4 text-blue-400"></i>
+                  Office &amp; Home AMC Plans
+                </span>
+                <span class="text-xs font-semibold text-blue-300">Priority</span>
+              </div>
+              <div class="flex items-center justify-between rounded-xl border border-slate-800 bg-slate-800/60 px-4 py-3">
+                <span class="inline-flex items-center gap-2.5 text-sm font-medium text-slate-100">
+                  <i data-lucide="wrench" class="h-4 w-4 text-blue-400"></i>
+                  Screen, Battery &amp; Keyboard
+                </span>
+                <span class="text-xs font-semibold text-emerald-300">Doorstep</span>
+              </div>
+              <div class="flex items-center justify-between rounded-xl border border-slate-800 bg-slate-800/60 px-4 py-3">
+                <span class="inline-flex items-center gap-2.5 text-sm font-medium text-slate-100">
+                  <i data-lucide="wifi" class="h-4 w-4 text-blue-400"></i>
+                  Printer, Wi-Fi &amp; Mac Setup
+                </span>
+                <span class="text-xs font-semibold text-emerald-300">Same-Day</span>
+              </div>
+              <div class="flex items-center justify-between rounded-xl border border-slate-800 bg-slate-800/60 px-4 py-3">
+                <span class="inline-flex items-center gap-2.5 text-sm font-medium text-slate-100">
+                  <i data-lucide="cpu" class="h-4 w-4 text-amber-400"></i>
+                  Motherboard &amp; Major Repairs
+                </span>
+                <span class="text-xs font-semibold text-amber-300">Workshop</span>
+              </div>
+            </div>
+
+            <div class="mt-5 flex items-center justify-between rounded-xl bg-blue-600/15 px-4 py-3 text-xs text-blue-200">
+              <span>Quote after diagnosis · Approval first</span>
+              <span class="font-semibold text-white">Since 2021</span>
+            </div>
+          </div>
+
+          <div class="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-200 bg-white px-4 py-3 text-xs text-slate-600 shadow-sm sm:text-sm">
+            <span class="inline-flex items-center gap-1.5 font-medium text-slate-800">
+              <i data-lucide="truck" class="h-4 w-4 text-blue-700"></i>
+              We come to you for most issues across Hyderabad
+            </span>
+            <a href="https://maps.google.com/maps?cid=17330495396675337658" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-blue-700 hover:text-blue-800">
+              Google Profile
+              <i data-lucide="external-link" class="h-3.5 w-3.5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:py-16">
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-blue-700">What We Do</p>
+          <h2 class="mt-1 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">Core IT &amp; Computer Services</h2>
+          <p class="mt-2 max-w-2xl text-sm text-slate-600 sm:text-base">
+            Most repairs and setups are resolved right at your doorstep. Motherboard and major hardware repairs are handled carefully off-site after your approval.
+          </p>
+        </div>
+
+        <div id="serviceFilters" class="flex flex-wrap gap-2" role="tablist" aria-label="Filter services">
+          <button type="button" data-filter="all" class="filter-btn rounded-lg bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-white transition">All (9)</button>
+          <button type="button" data-filter="featured" class="filter-btn rounded-lg border border-slate-300 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-100">Priority</button>
+          <button type="button" data-filter="hardware" class="filter-btn rounded-lg border border-slate-300 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-100">Hardware &amp; Mac</button>
+          <button type="button" data-filter="software" class="filter-btn rounded-lg border border-slate-300 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-100">Software &amp; Data</button>
+          <button type="button" data-filter="business" class="filter-btn rounded-lg border border-slate-300 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-100">AMC &amp; Network</button>
+        </div>
+      </div>
+
+      <div id="servicesGrid" class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="border-y border-slate-200 bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:py-16">
+        <div class="max-w-2xl">
+          <p class="text-xs font-semibold uppercase tracking-wider text-blue-700">Why RohanTech Solutions</p>
+          <h2 class="mt-1 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">Dependable Tech Help Without the Hassle</h2>
+        </div>
+
+        <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-blue-100 text-blue-700">
+              <i data-lucide="shield-check" class="h-5 w-5"></i>
+            </span>
+            <h3 class="mt-4 text-base font-semibold text-slate-900">6 Years (Since 2021)</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Trusted experience across Windows laptops, Mac systems, desktops, printers, and Wi-Fi networks.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-100 text-emerald-700">
+              <i data-lucide="map-pin" class="h-5 w-5"></i>
+            </span>
+            <h3 class="mt-4 text-base font-semibold text-slate-900">Doorstep Resolution</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-slate-600">We travel across Hyderabad (20–25 km radius). Only motherboard or major hardware repairs require workshop handling.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-100 text-indigo-700">
+              <i data-lucide="file-check" class="h-5 w-5"></i>
+            </span>
+            <h3 class="mt-4 text-base font-semibold text-slate-900">Quote After Diagnosis</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-slate-600">No guesswork pricing—we inspect your system first, share a clear quotation, and proceed only after your approval.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-amber-100 text-amber-700">
+              <i data-lucide="clock" class="h-5 w-5"></i>
+            </span>
+            <h3 class="mt-4 text-base font-semibold text-slate-900">Open Every Day</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Available Monday through Sunday from 9:30 AM to 9:00 PM for home users and offices.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:py-16">
+      <div class="max-w-2xl">
+        <p class="text-xs font-semibold uppercase tracking-wider text-blue-700">Transparent Process</p>
+        <h2 class="mt-1 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">How Diagnosis &amp; Repair Works</h2>
+      </div>
+
+      <div class="mt-8 grid gap-5 md:grid-cols-3">
+        <div class="rounded-2xl border border-slate-200 bg-white p-6">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-slate-900 text-sm font-bold text-white">1</span>
+          <h3 class="mt-4 text-base font-semibold text-slate-900">Book or Message Us</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Share your device issue and preferred time slot via WhatsApp, call, or the form below.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-6">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-slate-900 text-sm font-bold text-white">2</span>
+          <h3 class="mt-4 text-base font-semibold text-slate-900">System Check &amp; Quotation</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Because exact costs depend on the root issue, we inspect your system first and give you a clear quotation before doing any work.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-6">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-slate-900 text-sm font-bold text-white">3</span>
+          <h3 class="mt-4 text-base font-semibold text-slate-900">Fix After Your Approval</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Once you approve the quote, we resolve the issue—at your doorstep for most jobs or safely in the workshop for major hardware repairs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking / Contact Section -->
+    <section id="book" class="border-y border-slate-200 bg-slate-900 text-white">
+      <div class="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-5 lg:py-16">
+        <div class="lg:col-span-2">
+          <p class="text-xs font-semibold uppercase tracking-wider text-blue-300">Book an Appointment</p>
+          <h2 class="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">Ready to Fix Your Device?</h2>
+          <p class="mt-3 text-sm leading-relaxed text-slate-300 sm:text-base">
+            We serve homes and offices across Hyderabad (20–25 km radius). Fill out your request to send directly on WhatsApp or copy for email.
+          </p>
+
+          <div class="mt-8 space-y-4 rounded-2xl border border-slate-800 bg-slate-800/60 p-5 text-sm">
+            <div class="flex items-start gap-3">
+              <i data-lucide="phone" class="mt-0.5 h-5 w-5 text-blue-300"></i>
+              <div>
+                <p class="font-semibold text-white">Call / WhatsApp</p>
+                <a href="tel:+917396345795" class="text-blue-200 hover:underline">+91 7396345795</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i data-lucide="mail" class="mt-0.5 h-5 w-5 text-blue-300"></i>
+              <div>
+                <p class="font-semibold text-white">Email</p>
+                <a href="mailto:it.engineer027@gmail.com" class="break-all text-blue-200 hover:underline">it.engineer027@gmail.com</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i data-lucide="clock" class="mt-0.5 h-5 w-5 text-blue-300"></i>
+              <div>
+                <p class="font-semibold text-white">Business Hours</p>
+                <p class="text-slate-300">Monday – Sunday: 9:30 AM – 9:00 PM</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i data-lucide="map-pin" class="mt-0.5 h-5 w-5 text-blue-300"></i>
+              <div>
+                <p class="font-semibold text-white">Service Coverage</p>
+                <p class="text-slate-300">Across Hyderabad (20–25 km radius) · Online appointments available</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2.5 pt-2">
+              <a href="https://wa.me/917396345795?text=Hi%20RohanTech%20Solutions%2C%20I%20need%20IT%20support." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded-xl bg-green-600 px-3 py-2.5 font-semibold text-white transition hover:bg-green-700">
+                <i data-lucide="message-circle" class="h-4 w-4"></i>
+                WhatsApp
+              </a>
+              <a href="https://maps.google.com/maps?cid=17330495396675337658" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded-xl bg-white/10 px-3 py-2.5 font-semibold text-white transition hover:bg-white/20">
+                <i data-lucide="map" class="h-4 w-4"></i>
+                Maps Profile
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-3">
+          <form id="bookingForm" class="rounded-2xl bg-white p-6 text-slate-900 shadow-xl sm:p-8">
+            <h3 class="text-lg font-bold text-slate-900">Request Doorstep or Online Support</h3>
+            <p class="mt-1 text-sm text-slate-600">We'll check your system first and share a quotation before starting any work.</p>
+
+            <div class="mt-6 grid gap-4 sm:grid-cols-2">
+              <div>
+                <label for="customerName" class="block text-xs font-semibold uppercase tracking-wide text-slate-600">Your Name</label>
+                <input id="customerName" type="text" required placeholder="e.g. Karthik Reddy" class="mt-1.5 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100" />
+              </div>
+              <div>
+                <label for="customerArea" class="block text-xs font-semibold uppercase tracking-wide text-slate-600">Area / Location (Hyderabad)</label>
+                <input id="customerArea" type="text" required placeholder="e.g. Madhapur, Gachibowli, KPHB" class="mt-1.5 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100" />
+              </div>
+            </div>
+
+            <div class="mt-4 grid gap-4 sm:grid-cols-2">
+              <div>
+                <label for="serviceSelect" class="block text-xs font-semibold uppercase tracking-wide text-slate-600">Service Needed</label>
+                <select id="serviceSelect" class="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100">
+                  <option value="Office & Home AMC Plans">Office &amp; Home AMC Plans</option>
+                  <option value="Laptop Screen, Battery & Keyboard Replacement">Laptop Screen, Battery &amp; Keyboard Replacement</option>
+                  <option value="Printer & Wi-Fi Setup">Printer &amp; Wi-Fi Setup</option>
+                  <option value="Mac Support & Troubleshooting">Mac Support &amp; Troubleshooting</option>
+                  <option value="SSD & RAM Upgrades">SSD &amp; RAM Upgrades</option>
+                  <option value="OS Troubleshooting & Virus Removal">OS Troubleshooting &amp; Virus Removal</option>
+                  <option value="Data Recovery & Backup">Data Recovery &amp; Backup</option>
+                  <option value="Application Installation">Application Installation</option>
+                  <option value="Motherboard & Major Hardware Repair">Motherboard &amp; Major Hardware Repair</option>
+                </select>
+              </div>
+              <div>
+                <label for="timeSlot" class="block text-xs font-semibold uppercase tracking-wide text-slate-600">Preferred Time (Daily)</label>
+                <select id="timeSlot" class="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100">
+                  <option value="Morning (9:30 AM – 12:30 PM)">Morning (9:30 AM – 12:30 PM)</option>
+                  <option value="Afternoon (12:30 PM – 4:30 PM)">Afternoon (12:30 PM – 4:30 PM)</option>
+                  <option value="Evening (4:30 PM – 9:00 PM)">Evening (4:30 PM – 9:00 PM)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="mt-4">
+              <label for="issueDetails" class="block text-xs font-semibold uppercase tracking-wide text-slate-600">Describe the Issue</label>
+              <textarea id="issueDetails" rows="3" required placeholder="Share your device brand/model and what issue you're facing..." class="mt-1.5 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100"></textarea>
+            </div>
+
+            <button type="submit" class="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-blue-700 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800">
+              <i data-lucide="send" class="h-4 w-4"></i>
+              Prepare WhatsApp / Email Request
+            </button>
+
+            <div id="bookingResult" class="mt-5 hidden rounded-xl border border-emerald-200 bg-emerald-50 p-4">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <p class="text-sm font-semibold text-emerald-900">Your request is ready to send</p>
+                  <p class="mt-0.5 text-xs text-emerald-800">Send directly on WhatsApp or copy the summary for email.</p>
+                </div>
+                <button id="copyRequestBtn" type="button" class="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-emerald-700 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-emerald-800">
+                  <i data-lucide="copy" class="h-3.5 w-3.5"></i>
+                  Copy
+                </button>
+              </div>
+              <pre id="bookingSummaryText" class="mt-3 whitespace-pre-wrap rounded-lg border border-emerald-200 bg-white p-3 font-sans text-xs leading-relaxed text-slate-800"></pre>
+              <div class="mt-3 grid gap-2 sm:grid-cols-2">
+                <a id="whatsappActionBtn" href="https://wa.me/917396345795" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-lg bg-green-600 px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-green-700">
+                  <i data-lucide="message-circle" class="h-4 w-4"></i>
+                  Send on WhatsApp
+                </a>
+                <a id="emailActionBtn" href="mailto:it.engineer027@gmail.com" class="inline-flex items-center justify-center gap-2 rounded-lg bg-slate-900 px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-slate-800">
+                  <i data-lucide="mail" class="h-4 w-4"></i>
+                  Send via Email
+                </a>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:py-16">
+      <div class="text-center">
+        <p class="text-xs font-semibold uppercase tracking-wider text-blue-700">FAQ</p>
+        <h2 class="mt-1 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">Common Questions</h2>
+      </div>
+
+      <div id="faqList" class="mt-8 space-y-3">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 py-8 text-center text-sm text-slate-600 sm:flex-row sm:px-6 sm:text-left">
+      <div>
+        <p class="font-semibold text-slate-900">RohanTech Solutions</p>
+        <p class="mt-0.5 text-xs text-slate-500">Since 2021 · Across Hyderabad (20–25 km radius) · Daily 9:30 AM – 9:00 PM</p>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-4 text-xs font-medium">
+        <a href="tel:+917396345795" class="hover:text-slate-900">+91 7396345795</a>
+        <a href="mailto:it.engineer027@gmail.com" class="hover:text-slate-900">it.engineer027@gmail.com</a>
+        <a href="https://maps.google.com/maps?cid=17330495396675337658" target="_blank" rel="noopener noreferrer" class="text-blue-700 hover:text-blue-800">Google Business Profile</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/917396345795?text=Hi%20RohanTech%20Solutions%2C%20I%20need%20IT%20support." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-5 left-5 z-40 inline-flex items-center gap-2 rounded-full bg-green-600 px-4 py-3 text-xs font-semibold text-white shadow-lg transition hover:bg-green-700 sm:text-sm">
+    <i data-lucide="message-circle" class="h-5 w-5"></i>
+    <span class="hidden sm:inline">WhatsApp</span>
+  </a>
+
+  <!-- Toast -->
+  <div id="toast" class="pointer-events-none fixed bottom-5 right-5 z-50 translate-y-4 rounded-xl bg-slate-900 px-4 py-2.5 text-xs font-medium text-white opacity-0 shadow-lg transition-all duration-200"></div>
+
+  <script>
+    const SITE_CONFIG = {
+      businessName: "RohanTech Solutions",
+      phoneDisplay: "+91 7396345795",
+      whatsappDigits: "917396345795",
+      email: "it.engineer027@gmail.com"
+    };
+
+    const SERVICES = [
+      {
+        id: "amc",
+        category: "business",
+        featured: true,
+        icon: "shield-check",
+        title: "Office & Home AMC Plans",
+        description: "Annual Maintenance Contracts for proactive system health checks, troubleshooting, and priority support for offices and home setups.",
+        tags: ["Priority", "Small Offices", "Preventive Care"]
+      },
+      {
+        id: "laptop-parts",
+        category: "hardware",
+        featured: true,
+        icon: "laptop",
+        title: "Laptop Screen, Battery & Keyboard Replacement",
+        description: "Reliable replacement for cracked screens, draining batteries, and faulty keyboards across major laptop brands.",
+        tags: ["Screens", "Batteries", "Keyboards"]
+      },
+      {
+        id: "printer-wifi",
+        category: "business",
+        featured: true,
+        icon: "wifi",
+        title: "Printer & Wi-Fi Setup",
+        description: "Hassle-free installation, driver setup, router configuration, and wireless connectivity fixes at your home or office.",
+        tags: ["Printers", "Routers", "Doorstep"]
+      },
+      {
+        id: "mac-support",
+        category: "hardware",
+        featured: true,
+        icon: "monitor-smartphone",
+        title: "Mac Support & Troubleshooting",
+        description: "Dedicated macOS setup, software troubleshooting, data backup, and performance optimization for MacBook and iMac users.",
+        tags: ["macOS", "MacBook", "Setup"]
+      },
+      {
+        id: "ssd-ram",
+        category: "hardware",
+        featured: false,
+        icon: "zap",
+        title: "SSD & RAM Upgrades",
+        description: "Speed up slow laptops and desktops with fast SSD migrations and memory upgrades tailored to your workload and budget.",
+        tags: ["Speedup", "SSD", "RAM"]
+      },
+      {
+        id: "os-virus",
+        category: "software",
+        featured: false,
+        icon: "monitor-cog",
+        title: "OS Troubleshooting & Virus Removal",
+        description: "Fix boot issues, blue screens, update errors, slowdowns, malware, and security threats without losing your workflow.",
+        tags: ["Windows", "Malware", "Drivers"]
+      },
+      {
+        id: "data-recovery",
+        category: "software",
+        featured: false,
+        icon: "hard-drive",
+        title: "Data Recovery & Backup",
+        description: "Recover deleted or inaccessible files safely and set up reliable backup workflows to protect important data.",
+        tags: ["File Recovery", "Backups", "Storage"]
+      },
+      {
+        id: "software",
+        category: "software",
+        featured: false,
+        icon: "download",
+        title: "Application Installation",
+        description: "Clean installation, configuration, and troubleshooting for essential office, productivity, and everyday software.",
+        tags: ["Office Tools", "Utilities", "Updates"]
+      },
+      {
+        id: "motherboard",
+        category: "hardware",
+        featured: false,
+        icon: "cpu",
+        title: "Motherboard & Major Hardware Repair",
+        description: "Board-level and major hardware diagnostics handled safely off-site at our workshop after inspection and quote approval.",
+        tags: ["Workshop", "Diagnostics", "Major Repairs"]
+      }
+    ];
+
+    const FAQS = [
+      {
+        q: "How much will my repair or service cost?",
+        a: "Pricing depends on the exact issue and any required parts. We always inspect the system first, explain the problem clearly, and share a quotation—work only begins after your approval."
+      },
+      {
+        q: "Do you offer doorstep service across Hyderabad?",
+        a: "Yes. We cover a 20–25 km radius across Hyderabad and come to you for most software, setup, upgrade, and repair jobs. Only motherboard and major hardware issues are handled separately off-site."
+      },
+      {
+        q: "What are your working hours?",
+        a: "RohanTech Solutions is open daily from Monday to Sunday, 9:30 AM to 9:00 PM."
+      },
+      {
+        q: "Do you support Mac systems and office AMC plans?",
+        a: "Yes—MacBook/macOS support, printer and Wi-Fi setup, laptop screen/battery/keyboard replacements, and customized Annual Maintenance Contracts (AMC) are core specialties."
+      },
+      {
+        q: "How do I book an appointment?",
+        a: "Call or WhatsApp us at +91 7396345795, email it.engineer027@gmail.com, or fill out the booking form above to send your request instantly."
+      }
+    ];
+
+    let activeFilter = "all";
+
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      toast.textContent = message;
+      toast.classList.remove("opacity-0", "translate-y-4");
+      toast.classList.add("opacity-100", "translate-y-0");
+      clearTimeout(window.__rtToastTimer);
+      window.__rtToastTimer = setTimeout(() => {
+        toast.classList.add("opacity-0", "translate-y-4");
+        toast.classList.remove("opacity-100", "translate-y-0");
+      }, 2400);
+    }
+
+    function renderServices() {
+      const grid = document.getElementById("servicesGrid");
+      const filtered = activeFilter === "all"
+        ? SERVICES
+        : activeFilter === "featured"
+          ? SERVICES.filter((s) => s.featured)
+          : SERVICES.filter((s) => s.category === activeFilter);
+
+      grid.innerHTML = filtered.map((s) => `
+        <article class="service-card flex flex-col rounded-2xl border ${s.featured ? "border-blue-200 bg-white ring-1 ring-blue-100" : "border-slate-200 bg-white"} p-6">
+          <div class="flex items-start justify-between gap-3">
+            <span class="inline-flex h-11 w-11 items-center justify-center rounded-xl ${s.featured ? "bg-blue-700 text-white" : "bg-blue-50 text-blue-700"}">
+              <i data-lucide="${s.icon}" class="h-5 w-5"></i>
+            </span>
+            ${s.featured ? '<span class="rounded-full bg-blue-50 px-2.5 py-0.5 text-[11px] font-semibold text-blue-700">Popular</span>' : ""}
+          </div>
+          <h3 class="mt-4 text-lg font-semibold text-slate-900">${s.title}</h3>
+          <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">${s.description}</p>
+          <div class="mt-4 flex flex-wrap gap-1.5">
+            ${s.tags.map((t) => `<span class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">${t}</span>`).join("")}
+          </div>
+          <button type="button" data-select-service="${s.title}" class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-blue-700 transition hover:text-blue-800">
+            Request this service
+            <i data-lucide="arrow-right" class="h-4 w-4"></i>
+          </button>
+        </article>
+      `).join("");
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    }
+
+    function renderFaqs() {
+      const list = document.getElementById("faqList");
+      list.innerHTML = FAQS.map((item, idx) => `
+        <div class="faq-item overflow-hidden rounded-2xl border border-slate-200 bg-white" data-open="${idx === 0 ? "true" : "false"}">
+          <button type="button" class="faq-toggle flex w-full items-center justify-between gap-4 px-5 py-4 text-left">
+            <span class="text-sm font-semibold text-slate-900 sm:text-base">${item.q}</span>
+            <i data-lucide="chevron-down" class="faq-chevron h-4 w-4 shrink-0 text-slate-500 transition-transform duration-200"></i>
+          </button>
+          <div class="faq-content">
+            <p class="px-5 pb-4 text-sm leading-relaxed text-slate-600">${item.a}</p>
+          </div>
+        </div>
+      `).join("");
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    }
+
+    function copyTextFallback(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast("Booking request copied!");
+      } catch (err) {
+        showToast("Select and copy the summary text manually.");
+      }
+      document.body.removeChild(ta);
+    }
+
+    document.getElementById("serviceFilters").addEventListener("click", (e) => {
+      const btn = e.target.closest(".filter-btn");
+      if (!btn) return;
+      activeFilter = btn.dataset.filter;
+      document.querySelectorAll(".filter-btn").forEach((b) => {
+        const active = b.dataset.filter === activeFilter;
+        b.className = active
+          ? "filter-btn rounded-lg bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-white transition"
+          : "filter-btn rounded-lg border border-slate-300 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-100";
+      });
+      renderServices();
+    });
+
+    document.getElementById("servicesGrid").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-select-service]");
+      if (!btn) return;
+      const serviceSelect = document.getElementById("serviceSelect");
+      const targetTitle = btn.dataset.selectService;
+      for (const option of serviceSelect.options) {
+        if (option.value === targetTitle) {
+          serviceSelect.value = option.value;
+          break;
+        }
+      }
+      document.getElementById("book").scrollIntoView({ behavior: "smooth" });
+      showToast(`Selected: ${serviceSelect.value}`);
+    });
+
+    document.getElementById("faqList").addEventListener("click", (e) => {
+      const toggle = e.target.closest(".faq-toggle");
+      if (!toggle) return;
+      const item = toggle.closest(".faq-item");
+      const isOpen = item.getAttribute("data-open") === "true";
+      item.setAttribute("data-open", isOpen ? "false" : "true");
+    });
+
+    document.getElementById("mobileMenuBtn").addEventListener("click", () => {
+      document.getElementById("mobileMenu").classList.toggle("hidden");
+    });
+
+    document.querySelectorAll(".mobile-link").forEach((link) => {
+      link.addEventListener("click", () => {
+        document.getElementById("mobileMenu").classList.add("hidden");
+      });
+    });
+
+    document.getElementById("bookingForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("customerName").value.trim();
+      const area = document.getElementById("customerArea").value.trim();
+      const service = document.getElementById("serviceSelect").value;
+      const timeSlot = document.getElementById("timeSlot").value;
+      const details = document.getElementById("issueDetails").value.trim();
+
+      const summary = [
+        `Appointment Request — ${SITE_CONFIG.businessName}`,
+        `Name: ${name}`,
+        `Area: ${area}`,
+        `Service: ${service}`,
+        `Preferred Slot: ${timeSlot}`,
+        `Issue Details: ${details}`,
+        `Note: Please inspect first and share a quotation before proceeding.`
+      ].join("\n");
+
+      document.getElementById("bookingSummaryText").textContent = summary;
+      document.getElementById("bookingResult").classList.remove("hidden");
+
+      const waBtn = document.getElementById("whatsappActionBtn");
+      waBtn.href = `https://wa.me/${SITE_CONFIG.whatsappDigits}?text=${encodeURIComponent(summary)}`;
+
+      const emailBtn = document.getElementById("emailActionBtn");
+      const subject = `IT Support Request: ${service} — ${name}`;
+      emailBtn.href = `mailto:${SITE_CONFIG.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(summary)}`;
+
+      showToast("Appointment summary ready!");
+    });
+
+    document.getElementById("copyRequestBtn").addEventListener("click", () => {
+      const text = document.getElementById("bookingSummaryText").textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text)
+          .then(() => showToast("Booking request copied!"))
+          .catch(() => copyTextFallback(text));
+      } else {
+        copyTextFallback(text);
+      }
+    });
+
+    renderServices();
+    renderFaqs();
+    if (window.lucide) {
+      window.lucide.createIcons();
+    }
+  </script>
+</body>
+</html>
